@@ -1,0 +1,121 @@
+[
+  {
+    "id": "1086",
+    "nome": "Besouro-Ladrão Dourado",
+    "mapa": "prt_sewb4",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1086.gif"
+  },
+  {
+    "id": "1251",
+    "nome": "Cavaleiro da tempestade",
+    "mapa": "xmas_dun02",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1251.gif"
+  },
+  {
+    "id": "1312",
+    "nome": "General Tartaruga",
+    "mapa": "tur_dun04",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1312.gif"
+  },
+  {
+    "id": "1046",
+    "nome": "Doppelganger",
+    "mapa": "gef_dun02",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1046.gif"
+  },
+  {
+    "id": "1046-2",
+    "nome": "Doppelganger",
+    "mapa": "gld_dun02",
+    "respawnMinutos": 480,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1046.gif"
+  },
+  {
+    "id": "1150",
+    "nome": "Flor do Luar",
+    "mapa": "pay_dun04",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1150.gif"
+  },
+  {
+    "id": "1734",
+    "nome": "Kiel D-01",
+    "mapa": "kh_dun02",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1734.gif"
+  },
+  {
+    "id": "1583",
+    "nome": "Tao Gunka",
+    "mapa": "beach_dun",
+    "respawnMinutos": 300,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1583.gif"
+  },
+  {
+    "id": "1511",
+    "nome": "Amon Ra",
+    "mapa": "moc_pryd06",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1511.gif"
+  },
+  {
+    "id": "1719",
+    "nome": "Detardeurus",
+    "mapa": "abyss_03",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1719.gif"
+  },
+  {
+    "id": "1871",
+    "nome": "Bispo decadente",
+    "mapa": "abbey02",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1871.gif"
+  },
+  {
+    "id": "1685",
+    "nome": "Vesper",
+    "mapa": "jupe_core",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1685.gif"
+  },
+  {
+    "id": "1688",
+    "nome": "Lady Tanee",
+    "mapa": "ayo_dun02",
+    "respawnMinutos": 350,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1688.gif"
+  },
+  {
+    "id": "1112",
+    "nome": "Drake",
+    "mapa": "treasure02",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1112.gif"
+  },
+  {
+    "id": "1252",
+    "nome": "Hatii",
+    "mapa": "xmas_fild01",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1252.gif"
+  },
+  {
+    "id": "1623",
+    "nome": "RSX-0806",
+    "mapa": "ein_dun02",
+    "respawnMinutos": 120,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1623.gif"
+  },
+  {
+    "id": "1087",
+    "nome": "Orc Herói",
+    "mapa": "gef_fild14",
+    "respawnMinutos": 60,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1087.gif"
+  }
+]
