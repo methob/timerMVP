@@ -33,6 +33,17 @@ fun HomeScreen(
 
     val filteredMvps = remember(mvps, search) {
         mvps.filter { it.nome.contains(search, ignoreCase = true) }
+            .sortedWith(
+                compareBy<MvpEntity> { it.ultimaMorte == null } // Sem dados por último
+                    .thenBy { 
+                        // Entre os que têm timer, os que nascem primeiro (nascimento menor) vêm primeiro
+                        if (it.ultimaMorte != null) {
+                            it.ultimaMorte + (it.respawnMinutos * 60_000L)
+                        } else {
+                            Long.MAX_VALUE
+                        }
+                    }
+            )
     }
 
     Scaffold(

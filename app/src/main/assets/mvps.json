@@ -117,5 +117,26 @@
     "mapa": "gef_fild14",
     "respawnMinutos": 60,
     "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1087.gif"
+  },
+  {
+    "id": "1751",
+    "nome": "Valquiria Randgris",
+    "mapa": "odin_tem03",
+    "respawnMinutos": 720,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1751.gif"
+  },
+  {
+    "id": "1708",
+    "nome": "Memória de Thanatos",
+    "mapa": "thana_boss",
+    "respawnMinutos": 720,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1708.gif"
+  },
+  {
+    "id": "1719",
+    "nome": "Dertadeurus",
+    "mapa": "abyss_03",
+    "respawnMinutos": 180,
+    "gifUrl": "https://ragnarokdatabase.com/assets/images/mobs/1719.gif"
   }
 ]

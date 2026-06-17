@@ -123,7 +123,7 @@ fun MvpItem(mvp: MvpEntity, viewModel: MvpViewModel) {
 
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "${mvp.nome}",
+                    text = "${mvp.nome}(${mvp.id})",
                     fontWeight = FontWeight.Bold,
                     fontSize = 20.sp
                 )
